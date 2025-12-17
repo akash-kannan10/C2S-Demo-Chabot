@@ -1,0 +1,7 @@
+{
+  "name": "Clean2Shine Assistant",
+  "description": "A professional AI voice assistant widget for Clean2Shine cleaning services.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
